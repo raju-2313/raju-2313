@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/logbook.svg" width="100%" alt="Raju Kumbhar, student, developer and Straw Hat at heart." /></p>
 
+<p align="center"><img src="https://one-piece.com/op/guidetothevoyage/assets/images/top/charactor.png" width="100%" alt="Official Straw Hat Pirates crew illustration from ONE PIECE.com" /></p>
+
 <h2 align="center">A builder from Sangli. A Straw Hat at heart.</h2>
 <p align="center">I'm Raju Kumbhar, a student and self-taught web developer from Maharashtra, India. I learn by building useful web apps, expressive interfaces and tools that solve real problems. One Piece is my favourite anime: curiosity, freedom and a crew worth growing with.</p>
 
@@ -36,7 +38,7 @@ Start with the problem. Map the user flow. Build a small working version, then i
 </details>
 
 ## The Straw Hat crew
-<p><img src="assets/crew.svg" width="100%" alt="The Straw Hat manifest. Ten crewmates, one shared adventure." /></p>
+<p align="center"><img src="https://one-piece.com/op/guidetothevoyage/assets/images/top/charactor.png" width="100%" alt="The Straw Hat crew, together on the voyage." /></p>
 
 | Crewmate | Their place in this logbook |
 | :--- | :--- |
