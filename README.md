@@ -1,6 +1,9 @@
 <p align="center"><img src="assets/hero-captain.jpg" width="100%" alt="Raju Kumbhar · Grand Line Logbook — Nami guiding you through Raju's builds" /></p>
 
-<p align="center"><a href="https://portfolio-sooty-ten-0qmgzn5nns.vercel.app">EXPLORE PORTFOLIO ↗</a> · <a href="#-the-bounty-board--built-projects">THE BOUNTY BOARD</a> · <a href="#-the-armory--tools--stack">THE ARMORY</a> · <a href="#-github-logbook">LOGBOOK</a> · <a href="#-lets-connect">CONNECT</a></p>
+<p align="center">
+  <a href="https://portfolio-sooty-ten-0qmgzn5nns.vercel.app"><img src="https://img.shields.io/badge/Explore_Portfolio-0b2634?style=for-the-badge&logo=vercel&logoColor=17a2b8" alt="Explore Portfolio" /></a>
+  <a href="#-lets-connect"><img src="https://img.shields.io/badge/Connect-c93326?style=for-the-badge&logo=gmail&logoColor=white" alt="Connect" /></a>
+</p>
 
 <p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
 
