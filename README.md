@@ -97,8 +97,7 @@
       <img src="https://img.shields.io/badge/GSAP-0b2634?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP" />
     </td>
     <td align="center" width="34%" valign="middle">
-      <sub>💬 <i>"Every bug gets patched! Here's the full stack keeping our ship running!"</i></sub><br/><br/>
-      <img src="assets/chopper.png" width="230" alt="Tony Tony Chopper" />
+      <img src="assets/chopper-bubble.png" width="265" alt="Tony Tony Chopper: Every bug gets patched! Here's our ship's full stack!" title="Tony Tony Chopper · Doctor" />
     </td>
     <td align="center" width="33%" valign="middle">
       <b>⚙️ Backend &amp; Data</b><br/><br/>
@@ -144,6 +143,10 @@
 <h3 align="center">My contributions</h3>
 <p align="center">
   <a href="assets/logbook-calendar.svg"><img src="assets/logbook-calendar.svg" width="100%" alt="Raju's real-time GitHub contribution calendar" title="Click to open interactive day-by-day hover calendar" /></a>
+</p>
+
+<p align="left">
+  <img src="assets/robin-bubble.png" width="380" alt="Nico Robin: Every language tells a story—see the Grand Line mix!" title="Nico Robin · Archaeologist" />
 </p>
 
 <p align="center"><img src="assets/github-logbook-bottom.jpg" width="100%" alt="Language Mix and Grand Line route map" /></p>

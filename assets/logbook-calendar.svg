@@ -9,7 +9,6 @@
   <rect x="8" y="4" width="1184" height="218" rx="10" fill="url(#calParch)" stroke="#2e1a0b" stroke-width="2.8"/>
   <rect x="18" y="12" width="1164" height="202" rx="5" fill="none" stroke="#593a1e" stroke-width="1.1" stroke-opacity="0.45"/>
   <text x="86.0" y="33" font-family="'Trebuchet MS', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#3a2312">NOV</text>
-<text x="106.5" y="33" font-family="'Trebuchet MS', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#3a2312">DEC</text>
 <text x="188.5" y="33" font-family="'Trebuchet MS', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#3a2312">JAN</text>
 <text x="270.5" y="33" font-family="'Trebuchet MS', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#3a2312">FEB</text>
 <text x="352.5" y="33" font-family="'Trebuchet MS', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#3a2312">MAR</text>
@@ -295,8 +294,8 @@
 <rect x="844.5" y="126.0" width="16.5" height="16.5" rx="3" fill="#277470" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>4 contributions on 2026-08-20</title></rect>
 <rect x="844.5" y="146.5" width="16.5" height="16.5" rx="3" fill="#66a89c" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>1 contribution on 2026-08-21</title></rect>
 <rect x="844.5" y="167.0" width="16.5" height="16.5" rx="3" fill="#66a89c" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>2 contributions on 2026-08-22</title></rect>
-<rect x="865.0" y="44.0" width="16.5" height="16.5" rx="3" fill="#66a89c" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>1 contribution on 2026-08-23</title></rect>
-<rect x="865.0" y="64.5" width="16.5" height="16.5" rx="3" fill="#d8c7a0" stroke="#bcae87" stroke-opacity="0.6" stroke-width="1"><title>0 contributions on 2026-08-24</title></rect>
+<rect x="865.0" y="44.0" width="16.5" height="16.5" rx="3" fill="#d8c7a0" stroke="#bcae87" stroke-opacity="0.6" stroke-width="1"><title>0 contributions on 2026-08-23</title></rect>
+<rect x="865.0" y="64.5" width="16.5" height="16.5" rx="3" fill="#66a89c" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>1 contribution on 2026-08-24</title></rect>
 <rect x="865.0" y="85.0" width="16.5" height="16.5" rx="3" fill="#66a89c" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>1 contribution on 2026-08-25</title></rect>
 <rect x="865.0" y="105.5" width="16.5" height="16.5" rx="3" fill="#d8c7a0" stroke="#bcae87" stroke-opacity="0.6" stroke-width="1"><title>0 contributions on 2026-08-26</title></rect>
 <rect x="865.0" y="126.0" width="16.5" height="16.5" rx="3" fill="#d8c7a0" stroke="#bcae87" stroke-opacity="0.6" stroke-width="1"><title>0 contributions on 2026-08-27</title></rect>
@@ -369,8 +368,8 @@
 <rect x="1070.0" y="64.5" width="16.5" height="16.5" rx="3" fill="#d8c7a0" stroke="#bcae87" stroke-opacity="0.6" stroke-width="1"><title>0 contributions on 2026-11-02</title></rect>
 <rect x="1070.0" y="85.0" width="16.5" height="16.5" rx="3" fill="#d8c7a0" stroke="#bcae87" stroke-opacity="0.6" stroke-width="1"><title>0 contributions on 2026-11-03</title></rect>
 <rect x="1070.0" y="105.5" width="16.5" height="16.5" rx="3" fill="#66a89c" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>1 contribution on 2026-11-04</title></rect>
-<rect x="1070.0" y="126.0" width="16.5" height="16.5" rx="3" fill="#e2b243" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>11 contributions on 2026-11-05</title></rect>
-<rect x="1070.0" y="146.5" width="16.5" height="16.5" rx="3" fill="#e2b243" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>34 contributions on 2026-11-06</title></rect>
+<rect x="1070.0" y="126.0" width="16.5" height="16.5" rx="3" fill="#e2b243" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>10 contributions on 2026-11-05</title></rect>
+<rect x="1070.0" y="146.5" width="16.5" height="16.5" rx="3" fill="#e2b243" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>35 contributions on 2026-11-06</title></rect>
 <rect x="1070.0" y="167.0" width="16.5" height="16.5" rx="3" fill="#d8c7a0" stroke="#bcae87" stroke-opacity="0.6" stroke-width="1"><title>0 contributions on 2026-11-07</title></rect>
 <rect x="1090.5" y="44.0" width="16.5" height="16.5" rx="3" fill="#e2b243" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>14 contributions on 2026-11-08</title></rect>
 <rect x="1090.5" y="64.5" width="16.5" height="16.5" rx="3" fill="#154b4d" stroke="#2b1a0c" stroke-opacity="0.6" stroke-width="1"><title>6 contributions on 2026-11-09</title></rect>
