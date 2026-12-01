@@ -154,6 +154,11 @@
 ## 🌊 Let's Connect
 
 <p align="center"><img src="assets/lets-connect.jpg" width="100%" alt="Let's Connect · Open Waters — Building something interesting? Let's talk." /></p>
-<p align="center"><a href="mailto:25ucs015@dkte.ac.in">EMAIL ↗</a> · <a href="https://www.linkedin.com/in/raju-kumbhar-72049a378/">LINKEDIN ↗</a> · <a href="https://github.com/raju-2313">GITHUB ↗</a> · <a href="https://www.instagram.com/rajuk_2313/">INSTAGRAM ↗</a></p>
+<p align="center">
+  <a href="mailto:25ucs015@dkte.ac.in"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/raju-kumbhar-72049a378/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/raju-2313"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.instagram.com/rajuk_2313/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
 <sub>Unofficial One Piece fan tribute. Character names belong to their rights holders. This profile is not affiliated with or endorsed by One Piece.</sub>
