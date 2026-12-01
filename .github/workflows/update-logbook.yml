@@ -23,7 +23,7 @@ jobs:
           node-version: '20'
       - name: Generate real-time logbook-stats.svg
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
         run: node .github/scripts/update_logbook.mjs
       - name: Commit updated stats SVG if changed
         run: |
