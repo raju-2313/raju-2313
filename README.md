@@ -33,7 +33,49 @@
 
 <p align="center"><img src="assets/ship-armory.jpg" width="100%" alt="The Armory · Tools & Stack — Zoro's three-sword style" /></p>
 
-<p align="center"><img src="assets/chopper-stack.svg" width="100%" alt="Tony Tony Chopper surrounded by Frontend & Motion, Backend & Data, and AI Tools & Automation stack" /></p>
+<table align="center">
+  <tr>
+    <td align="center" width="33%" valign="middle">
+      <b>⚔️ Frontend &amp; Motion</b><br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+      <img src="https://img.shields.io/badge/GSAP-0b2634?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP" />
+    </td>
+    <td align="center" width="34%" valign="middle">
+      <sub>💬 <i>"Every bug gets patched! Here's the full stack keeping our ship running!"</i></sub><br/><br/>
+      <img src="assets/chopper.png" width="230" alt="Tony Tony Chopper" />
+    </td>
+    <td align="center" width="33%" valign="middle">
+      <b>⚙️ Backend &amp; Data</b><br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Supabase-1C1C1C?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">
+      <b>🤖 AI Tools, Automation &amp; Workflow</b><br/><br/>
+      <img src="https://img.shields.io/badge/OpenAI-0b2634?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+      <img src="https://img.shields.io/badge/Gemini-0b2634?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Google Gemini" />
+      <img src="https://img.shields.io/badge/Claude-0b2634?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Anthropic Claude" />
+      <img src="https://img.shields.io/badge/Playwright-0b2634?style=for-the-badge&logo=playwright&logoColor=2EAD33" alt="Playwright" />
+      <img src="https://img.shields.io/badge/Chrome_MV3-0b2634?style=for-the-badge&logo=googlechrome&logoColor=4285F4" alt="Chrome Extensions MV3" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
+    </td>
+  </tr>
+</table>
 
 <p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
 
