@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-labelledby="sd-title sd-desc">
+  <title id="sd-title">Grand Line Sailing Divider</title>
+  <desc id="sd-desc">A flowing blue ocean line with a pirate ship sailing from right to left, pausing, and returning from left to right.</desc>
+  <defs>
+    <linearGradient id="oceanLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f4c5c" stop-opacity="0.25"/>
+      <stop offset="15%" stop-color="#17a2b8"/>
+      <stop offset="50%" stop-color="#38c6d9"/>
+      <stop offset="85%" stop-color="#17a2b8"/>
+      <stop offset="100%" stop-color="#0f4c5c" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="shipSail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8e8"/>
+      <stop offset="100%" stop-color="#e8d6b0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes flow {
+      to { stroke-dashoffset: -120; }
+    }
+    @keyframes voyage {
+      0%   { transform: translateX(1090px) scaleX(1); }
+      42%  { transform: translateX(90px) scaleX(1); }
+      48%  { transform: translateX(90px) scaleX(1); }
+      50%  { transform: translateX(90px) scaleX(-1); }
+      92%  { transform: translateX(1090px) scaleX(-1); }
+      98%  { transform: translateX(1090px) scaleX(-1); }
+      100% { transform: translateX(1090px) scaleX(1); }
+    }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50%      { transform: translateY(-2.5px) rotate(-1.5deg); }
+    }
+    .flow-line { animation: flow 4s linear infinite; }
+    .flow-shimmer { animation: flow 2.8s linear infinite; }
+    .ship-travel { animation: voyage 16s ease-in-out infinite; }
+    .ship-bob { animation: bob 2.2s ease-in-out infinite; transform-origin: 0px 44px; }
+    @media (prefers-reduced-motion: reduce) {
+      .flow-line, .flow-shimmer, .ship-travel, .ship-bob { animation: none; }
+      .ship-travel { transform: translateX(600px); }
+    }
+  </style>
+
+  <!-- Flowing Blue Ocean Line -->
+  <path d="M20,54 Q140,46 260,54 T500,54 T740,54 T980,54 T1180,54" fill="none" stroke="#115e70" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+  <path class="flow-line" d="M20,54 Q140,46 260,54 T500,54 T740,54 T980,54 T1180,54" fill="none" stroke="url(#oceanLine)" stroke-width="3" stroke-dasharray="28 12" stroke-linecap="round"/>
+  <path class="flow-shimmer" d="M40,60 Q160,54 280,60 T520,60 T760,60 T1000,60 T1160,60" fill="none" stroke="#6ee0f0" stroke-width="1.4" stroke-dasharray="14 26" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Pirate Ship Sailing Along the Line (facing left by default) -->
+  <g class="ship-travel">
+    <g class="ship-bob" stroke="#231409" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Wake behind ship -->
+      <path d="M26,53 Q38,50 48,54 M30,57 Q44,54 56,57" fill="none" stroke="#9be9f5" stroke-width="1.6" opacity="0.85"/>
+      <!-- Hull -->
+      <path d="M-28,44 L26,44 L20,55 L-20,55 Z" fill="#8b552b"/>
+      <path d="M-24,48 L24,48" stroke="#4d2c12" stroke-width="1.3"/>
+      <!-- Figurehead -->
+      <path d="M-28,44 L-34,39 L-27,37 L-23,44 Z" fill="#f3ead4"/>
+      <!-- Mast & Crow's Nest -->
+      <line x1="0" y1="12" x2="0" y2="44" stroke="#4a2b13" stroke-width="2.4"/>
+      <rect x="-6" y="12" width="12" height="5" rx="1" fill="#6b3e1d"/>
+      <!-- Red Flag -->
+      <path d="M0,7 L13,10 L0,13 Z" fill="#c93326"/>
+      <!-- Main Sail -->
+      <path d="M-19,19 Q0,15 19,19 Q23,31 18,40 Q0,36 -19,40 Q-24,29 -19,19 Z" fill="url(#shipSail)"/>
+      <!-- Mini Straw Hat Jolly Roger -->
+      <circle cx="0" cy="29" r="4" fill="#fffaf0" stroke-width="1.1"/>
+      <ellipse cx="0" cy="25.5" rx="5.5" ry="1.8" fill="#e8ba48" stroke-width="1"/>
+      <!-- Front Sail -->
+      <path d="M-21,23 L-31,34 L-21,36 Z" fill="#efe2c4"/>
+    </g>
+  </g>
+</svg>
