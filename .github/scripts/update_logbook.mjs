@@ -6,7 +6,15 @@ const token = process.env.GITHUB_TOKEN || '';
 
 async function fetchStats() {
   if (!token) {
-    return { total: 375, currentStreak: 5, longestStreak: 9 };
+    // Fallback to local scratch if present, else defaults
+    const scratchPath = String.raw`C:\Users\Raju\.gemini\antigravity\brain\aea715fb-1797-46ea-9872-303551b6481d\scratch\gh_stats.json`;
+    if (fs.existsSync(scratchPath)) {
+      const buf = fs.readFileSync(scratchPath);
+      const rawText = (buf[0] === 0xff && buf[1] === 0xfe) ? buf.slice(2).toString('utf16le') : buf.toString('utf8').replace(/^\uFEFF/, '');
+      const cal = JSON.parse(rawText).data.user.contributionsCollection.contributionCalendar;
+      return computeFromCalendar(cal);
+    }
+    return { total: 392, currentStreak: 5, longestStreak: 9, weeks: [] };
   }
   const query = `query($login: String!) {
     user(login: $login) {
@@ -36,8 +44,11 @@ async function fetchStats() {
   }
   const json = await res.json();
   const cal = json.data.user.contributionsCollection.contributionCalendar;
-  const days = cal.weeks.flatMap(w => w.contributionDays);
+  return computeFromCalendar(cal);
+}
 
+function computeFromCalendar(cal) {
+  const days = cal.weeks.flatMap(w => w.contributionDays);
   let longestStreak = 0, cur = 0;
   for (const d of days) {
     if (d.contributionCount > 0) {
@@ -57,11 +68,12 @@ async function fetchStats() {
   return {
     total: cal.totalContributions,
     currentStreak,
-    longestStreak
+    longestStreak,
+    weeks: cal.weeks
   };
 }
 
-function buildSvg({ total, currentStreak, longestStreak }) {
+function buildStatsSvg({ total, currentStreak, longestStreak }) {
   const rivet = (cx, cy) =>
     `<circle cx="${cx}" cy="${cy}" r="3.8" fill="url(#brass)" stroke="#2e1a0b" stroke-width="1.3"/><circle cx="${cx - 0.9}" cy="${cy - 0.9}" r="1.1" fill="#fff2cc" opacity="0.75"/>`;
 
@@ -108,11 +120,9 @@ function buildSvg({ total, currentStreak, longestStreak }) {
     }
   </style>
 
-  <!-- Parchment strip matching github-logbook-header.jpg -->
   <rect x="8" y="0" width="1184" height="148" rx="10" fill="url(#parchBg)" stroke="#2e1a0b" stroke-width="3"/>
   <rect x="20" y="6" width="1160" height="134" rx="4" fill="none" stroke="#593a1e" stroke-width="1.2" stroke-opacity="0.45"/>
 
-  <!-- Plaque 1: CONTRIBUTIONS -->
   <g transform="translate(56, 22)" filter="url(#drop)">
     <rect x="0" y="0" width="328" height="104" rx="9" fill="url(#plaque)" stroke="#2e1a0b" stroke-width="2.6"/>
     <rect x="7" y="7" width="314" height="90" rx="5" fill="none" stroke="#7d5830" stroke-width="1.1"/>
@@ -125,7 +135,6 @@ function buildSvg({ total, currentStreak, longestStreak }) {
     <text class="stat-num" x="190" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="900" fill="#231409">${total}</text>
   </g>
 
-  <!-- Plaque 2: CURRENT STREAK -->
   <g transform="translate(436, 22)" filter="url(#drop)">
     <rect x="0" y="0" width="328" height="104" rx="9" fill="url(#plaque)" stroke="#2e1a0b" stroke-width="2.6"/>
     <rect x="7" y="7" width="314" height="90" rx="5" fill="none" stroke="#7d5830" stroke-width="1.1"/>
@@ -141,7 +150,6 @@ function buildSvg({ total, currentStreak, longestStreak }) {
     <text class="stat-num" x="190" y="84" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="900" fill="#231409">${currentStreak} ${currentStreak === 1 ? 'day' : 'days'}</text>
   </g>
 
-  <!-- Plaque 3: LONGEST STREAK -->
   <g transform="translate(816, 22)" filter="url(#drop)">
     <rect x="0" y="0" width="328" height="104" rx="9" fill="url(#plaque)" stroke="#2e1a0b" stroke-width="2.6"/>
     <rect x="7" y="7" width="314" height="90" rx="5" fill="none" stroke="#7d5830" stroke-width="1.1"/>
@@ -159,8 +167,83 @@ function buildSvg({ total, currentStreak, longestStreak }) {
 </svg>`;
 }
 
+function buildCalendarSvg({ weeks }) {
+  const cellColor = (count) => {
+    if (count === 0) return '#d8c7a0';
+    if (count <= 2) return '#66a89c';
+    if (count <= 5) return '#277470';
+    if (count <= 9) return '#154b4d';
+    return '#e2b243';
+  };
+  const monthNames = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+  const dayLabels = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
+  const gridX = 86;
+  const gridY = 44;
+  const cellSize = 16.5;
+  const gap = 4.0;
+  const step = cellSize + gap;
+
+  let monthSvg = '';
+  let lastMonth = -1;
+  let cellsSvg = '';
+
+  weeks.forEach((w, wi) => {
+    const first = w.contributionDays[0];
+    if (first) {
+      const m = parseInt(first.date.slice(5, 7), 10) - 1;
+      if (m !== lastMonth && wi < weeks.length - 1) {
+        const mx = (gridX + wi * step).toFixed(1);
+        monthSvg += `<text x="${mx}" y="33" font-family="'Trebuchet MS', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#3a2312">${monthNames[m]}</text>\n`;
+        lastMonth = m;
+      }
+    }
+    w.contributionDays.forEach((d, di) => {
+      const x = (gridX + wi * step).toFixed(1);
+      const y = (gridY + di * step).toFixed(1);
+      const fill = cellColor(d.contributionCount);
+      const stroke = d.contributionCount === 0 ? '#bcae87' : '#2b1a0c';
+      const label = d.contributionCount === 1
+        ? `1 contribution on ${d.date}`
+        : `${d.contributionCount} contributions on ${d.date}`;
+      cellsSvg += `<rect x="${x}" y="${y}" width="${cellSize}" height="${cellSize}" rx="3" fill="${fill}" stroke="${stroke}" stroke-opacity="0.6" stroke-width="1"><title>${label}</title></rect>\n`;
+    });
+  });
+
+  const daySvg = dayLabels.map((lbl, i) => {
+    const y = (gridY + i * step + 12.5).toFixed(1);
+    return `<text x="74" y="${y}" text-anchor="end" font-family="'Trebuchet MS', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#3a2312">${lbl}</text>`;
+  }).join('\n');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" role="img" aria-label="One Piece Grand Line Real-Time GitHub Contribution Calendar">
+  <defs>
+    <linearGradient id="calParch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7ebd0"/>
+      <stop offset="50%" stop-color="#edd8ab"/>
+      <stop offset="100%" stop-color="#dec08a"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="4" width="1184" height="218" rx="10" fill="url(#calParch)" stroke="#2e1a0b" stroke-width="2.8"/>
+  <rect x="18" y="12" width="1164" height="202" rx="5" fill="none" stroke="#593a1e" stroke-width="1.1" stroke-opacity="0.45"/>
+  ${monthSvg}
+  ${daySvg}
+  ${cellsSvg}
+  <g transform="translate(996, 196)">
+    <text x="0" y="11" font-family="'Trebuchet MS', Arial, sans-serif" font-size="11" font-weight="800" fill="#4b3019">LESS</text>
+    <rect x="38" y="0" width="12" height="12" rx="2.5" fill="#d8c7a0" stroke="#7d5f3a" stroke-width="0.9"/>
+    <rect x="54" y="0" width="12" height="12" rx="2.5" fill="#66a89c" stroke="#2b1a0c" stroke-width="0.9"/>
+    <rect x="70" y="0" width="12" height="12" rx="2.5" fill="#277470" stroke="#2b1a0c" stroke-width="0.9"/>
+    <rect x="86" y="0" width="12" height="12" rx="2.5" fill="#154b4d" stroke="#2b1a0c" stroke-width="0.9"/>
+    <rect x="102" y="0" width="12" height="12" rx="2.5" fill="#e2b243" stroke="#2b1a0c" stroke-width="0.9"/>
+    <text x="120" y="11" font-family="'Trebuchet MS', Arial, sans-serif" font-size="11" font-weight="800" fill="#4b3019">MORE</text>
+  </g>
+</svg>`;
+}
+
 const stats = await fetchStats();
-const outPath = path.resolve(process.cwd(), 'assets', 'logbook-stats.svg');
-fs.mkdirSync(path.dirname(outPath), { recursive: true });
-fs.writeFileSync(outPath, buildSvg(stats), 'utf8');
-console.log('Updated logbook-stats.svg:', stats);
+const assetsDir = path.resolve(process.cwd(), 'assets');
+fs.mkdirSync(assetsDir, { recursive: true });
+fs.writeFileSync(path.join(assetsDir, 'logbook-stats.svg'), buildStatsSvg(stats), 'utf8');
+if (stats.weeks && stats.weeks.length > 0) {
+  fs.writeFileSync(path.join(assetsDir, 'logbook-calendar.svg'), buildCalendarSvg(stats), 'utf8');
+}
+console.log('Updated logbook-stats.svg and logbook-calendar.svg:', { total: stats.total, currentStreak: stats.currentStreak, longestStreak: stats.longestStreak, weeks: stats.weeks?.length || 0 });

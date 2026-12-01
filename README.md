@@ -135,17 +135,13 @@
 <p align="center"><img src="assets/logbook-stats.svg" width="100%" alt="Real-time GitHub contributions, current streak, and longest streak" /></p>
 <p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="68%" align="center" valign="middle">
-      <h3 align="center">My contributions</h3>
-      <img src="https://ghchart.rshah.org/17a2b8/raju-2313" width="100%" alt="Raju's real-time GitHub contribution calendar" title="Raju's real-time GitHub contribution calendar" />
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="assets/brook-bubble.png" width="280" alt="Brook: Yohohoho! Keep the commits playing!" title="Brook · Voyage Rhythm: Yohohoho! Keep the commits playing!" />
-    </td>
-  </tr>
-</table>
+<p align="right">
+  <img src="assets/brook-bubble.png" width="320" alt="Brook: Yohohoho! Keep the commits playing!" title="Brook · Voyage Rhythm: Yohohoho! Keep the commits playing!" />
+</p>
+<h3 align="center">My contributions</h3>
+<p align="center">
+  <a href="assets/logbook-calendar.svg"><img src="assets/logbook-calendar.svg" width="100%" alt="Raju's real-time GitHub contribution calendar" title="Click to open interactive day-by-day hover calendar" /></a>
+</p>
 
 <p align="center"><img src="assets/github-logbook-bottom.jpg" width="100%" alt="Language Mix and Grand Line route map" /></p>
 

@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths-ignore:
       - 'assets/logbook-stats.svg'
+      - 'assets/logbook-calendar.svg'
   workflow_dispatch:
 
 permissions:
@@ -28,7 +29,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/logbook-stats.svg
+          git add assets/logbook-stats.svg assets/logbook-calendar.svg
           if ! git diff --cached --quiet; then
             git commit -m "Update real-time GitHub Logbook stats"
             git push
