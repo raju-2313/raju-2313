@@ -1,16 +1,12 @@
-<p align="center"><img src="https://one-piece.com/op/guidetothevoyage/assets/images/top/charactor.png" width="100%" alt="Official Straw Hat Pirates crew illustration from ONE PIECE.com" /></p>
+<p align="center"><img src="assets/hero-captain.jpg" width="100%" alt="Raju Kumbhar · Grand Line Logbook — Nami guiding you through Raju's builds" /></p>
 
-<h1 align="center">RAJU KUMBHAR · GRAND LINE LOGBOOK</h1>
-<p align="center"><b>Builder from Sangli, Maharashtra</b> · Web apps, AI tools & expressive interfaces</p>
 <p align="center"><a href="https://portfolio-sooty-ten-0qmgzn5nns.vercel.app">EXPLORE PORTFOLIO ↗</a> · <a href="#-the-bounty-board--built-projects">THE BOUNTY BOARD</a> · <a href="#-the-armory--tools--stack">THE ARMORY</a> · <a href="#-github-logbook">LOGBOOK</a> · <a href="#-lets-connect">CONNECT</a></p>
-
-> 🧭 **Nami (Navigator):** *"Follow the Log Pose! I've charted Raju's voyage—from local AI gateways and Chrome extensions to interactive web apps. Let's sail straight to the Bounty Board!"*
 
 <p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
 
 ## 🏴‍☠️ The Bounty Board · Built Projects
 
-> 🔧 **Franky (Shipwright):** *"SUUUPER!! Forget boring bullet lists—every ship in this harbor was built to solve a real problem. Take a tour of what Raju's forged!"*
+<p align="center"><img src="assets/bounty-board.jpg" width="100%" alt="The Bounty Board · Built Projects — Franky: SUUUPER! Check out the projects Raju built from scratch!" /></p>
 
 | Ship / Project | Guided Walkthrough & What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -35,7 +31,7 @@
 
 ## ⚔️ The Armory · Tools & Stack
 
-> ⚔️ **Roronoa Zoro (Swordsman):** *"Three-sword style—TypeScript, Python, and shipping clean code. No shortcuts on the fundamentals."*
+<p align="center"><img src="assets/ship-armory.jpg" width="100%" alt="The Armory · Tools & Stack — Zoro: Three-sword style: TypeScript, Python & clean code!" /></p>
 
 | Frontend & Interfaces | Backend, AI & Data | Motion & Workflow |
 | :--- | :--- | :--- |
