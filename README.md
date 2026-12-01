@@ -6,7 +6,7 @@
 
 ## 🏴‍☠️ The Bounty Board · Built Projects
 
-<p align="center"><img src="assets/bounty-board.jpg" width="100%" alt="The Bounty Board · Built Projects — Franky: SUUUPER! Check out the projects Raju built from scratch!" /></p>
+<p align="center"><img src="assets/bounty-board.jpg" width="100%" alt="The Bounty Board · Built Projects — Franky showcasing Raju's ships" /></p>
 
 | Ship / Project | Guided Walkthrough & What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -31,7 +31,7 @@
 
 ## ⚔️ The Armory · Tools & Stack
 
-<p align="center"><img src="assets/ship-armory.jpg" width="100%" alt="The Armory · Tools & Stack — Zoro: Three-sword style: TypeScript, Python & clean code!" /></p>
+<p align="center"><img src="assets/ship-armory.jpg" width="100%" alt="The Armory · Tools & Stack — Zoro's three-sword style" /></p>
 
 | Frontend & Interfaces | Backend, AI & Data | Motion & Workflow |
 | :--- | :--- | :--- |
