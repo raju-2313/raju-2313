@@ -189,9 +189,9 @@ function buildCalendarSvg({ weeks }) {
   let cellsSvg = '';
 
   weeks.forEach((w, wi) => {
-    const first = w.contributionDays[0];
-    if (first) {
-      const m = parseInt(first.date.slice(5, 7), 10) - 1;
+    const refDay = w.contributionDays[Math.min(6, w.contributionDays.length - 1)];
+    if (refDay) {
+      const m = parseInt(refDay.date.slice(5, 7), 10) - 1;
       if (m !== lastMonth && (wi - lastMonthCol) >= 3 && wi < weeks.length - 1) {
         const mx = (gridX + wi * step).toFixed(1);
         monthSvg += `<text x="${mx}" y="33" font-family="'Trebuchet MS', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#3a2312">${monthNames[m]}</text>\n`;
