@@ -46,19 +46,37 @@
 
 <p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
 
-## 🗺️ GitHub Logbook
+## GitHub Analytics & Activity Telemetry
 
-<p align="center"><img src="assets/github-logbook-top.jpg" width="100%" alt="GitHub Logbook · Activity" /></p>
+<p align="center"><img src="assets/analytics-plaque.svg" width="100%" alt="One Piece-inspired Grand Line analytics panel" /></p>
+
+<p align="center"><img src="https://ghchart.rshah.org/17a2b8/raju-2313" width="100%" alt="Raju's live GitHub contribution calendar" /></p>
+<p align="center"><sub>Each square marks a contribution day on the voyage.</sub></p>
+
+<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raju-2313&layout=compact&hide_border=true&bg_color=F1DFB4&title_color=234B49&text_color=443322&border_color=C69A55" alt="Most used languages across Raju's public repositories" /></p>
+
+<p align="center"><a href="https://github.com/raju-2313?tab=repositories">OPEN THE PUBLIC ACTIVITY LOG ↗</a></p>
+
 <p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
-<h3 align="center">My contributions</h3>
-<p align="center"><img src="https://ghchart.rshah.org/17a2b8/raju-2313" width="100%" alt="Raju's real-time GitHub contribution calendar" /></p>
-<p align="center"><img src="assets/github-logbook-bottom.jpg" width="100%" alt="Language Mix and Grand Line route map" /></p>
 
-<p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
+## Let's Connect · Open Waters
 
-## 🌊 Let's Connect
+<table>
+<tr>
+<td width="58%" valign="middle">
 
-<p align="center"><img src="assets/lets-connect.jpg" width="100%" alt="Let's Connect · Open Waters — Building something interesting? Let's talk." /></p>
-<p align="center"><a href="mailto:25ucs015@dkte.ac.in">EMAIL ↗</a> · <a href="https://www.linkedin.com/in/raju-kumbhar-72049a378/">LINKEDIN ↗</a> · <a href="https://github.com/raju-2313">GITHUB ↗</a> · <a href="https://www.instagram.com/rajuk_2313/">INSTAGRAM ↗</a></p>
+Building something interesting? Let's talk.
+
+<p><a href="mailto:25ucs015@dkte.ac.in">EMAIL ↗</a> · <a href="https://www.linkedin.com/in/raju-kumbhar-72049a378/">LINKEDIN ↗</a></p>
+<p><a href="https://github.com/raju-2313">GITHUB ↗</a> · <a href="https://www.instagram.com/rajuk_2313/">INSTAGRAM ↗</a></p>
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<img src="assets/luffy-yo.svg" width="330" alt="Luffy waves hello and says Yo!" />
+
+</td>
+</tr>
+</table>
 
 <sub>Unofficial One Piece fan tribute. Character names belong to their rights holders. This profile is not affiliated with or endorsed by One Piece.</sub>
