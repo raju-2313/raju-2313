@@ -14,8 +14,6 @@
 | Ship / Project | Guided Walkthrough & What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **ContextCapture** | *"Need to remember what you found across 20 open tabs?"* — Local-first Chrome MV3 extension that captures selected text, deduplicated screenshots, links & notes per tab context in IndexedDB. | `TypeScript` `Preact` `Vite` | [Code](https://github.com/raju-2313/context-capture) |
-| **TokenRouter** | *"Keep every AI request routed cleanly."* — Local OpenAI-compatible LLM gateway with SQLite usage accounting and token-aware routing across provider accounts. | `Python` `SQLite` | [Code](https://github.com/raju-2313/TokenRouter) |
-| **Unstuck** | *"Staring at a task and can't start?"* — Mobile-first AI procrastination breaker that shrinks an avoided task into one concrete 2-minute Start Mode action. | `Next.js` `TypeScript` `Supabase` | [Code](https://github.com/raju-2313/unstuck) |
 | **HCC-AutoEngage** | *"Built for the community crew."* — Open-source engagement & workflow automation initiative maintained for the HackerRank Campus Crew. | `JavaScript` `PostgreSQL` | [Code](https://github.com/raju-2313/HCC-AutoEngage) |
 | **Personal Portfolio** | *"Want the full story?"* — Interactive developer portfolio showcasing projects and growth with GSAP scroll reveals and reduced-motion support. | `CSS` `JavaScript` `GSAP` | [Live](https://portfolio-sooty-ten-0qmgzn5nns.vercel.app) · [Code](https://github.com/raju-2313/Portfolio) |
 | **Sunny Thumbnails** | *"Make it hit like a movie."* — Cinematic interactive portfolio redesign showcasing 57 thumbnails with smooth motion. | `JavaScript` `CSS` `HTML` | [Live](https://sunny-thumbnails-portfolio.vercel.app) · [Code](https://github.com/raju-2313/redesign-portfolio-sunny-thumbnails) |
@@ -25,7 +23,6 @@
 <p align="center">
   <a href="https://smarttrolley05.netlify.app/"><img src="https://img.shields.io/badge/Smart_Trolley_Live-1b4332?style=for-the-badge&logo=netlify&logoColor=74c69d" alt="Smart Trolley Live" /></a>
   <a href="https://sunny-thumbnails-portfolio.vercel.app"><img src="https://img.shields.io/badge/Sunny_Thumbnails-1b4332?style=for-the-badge&logo=vercel&logoColor=74c69d" alt="Sunny Thumbnails" /></a>
-  <a href="https://github.com/raju-2313/PIXELHACK-2.0"><img src="https://img.shields.io/badge/PIXELHACK_2.0-1b4332?style=for-the-badge&logo=github&logoColor=74c69d" alt="PIXELHACK 2.0" /></a>
 </p>
 
 <p align="center"><img src="assets/sanji-card.svg" width="100%" alt="Sanji · UI Craft & Presentation with revolving red Diable Jambe fire border" /></p>

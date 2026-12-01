@@ -78,9 +78,6 @@
 
       <circle cx="8" cy="102" r="4.5" fill="#52b788"/>
       <text x="24" y="108"><tspan font-weight="800" fill="#74c69d">Sunny Thumbnails</tspan> — 57-thumbnail interactive showcase</text>
-
-      <circle cx="8" cy="148" r="4.5" fill="#52b788"/>
-      <text x="24" y="154"><tspan font-weight="800" fill="#74c69d">PIXELHACK 2.0</tspan> — Hackathon build &amp; experiments</text>
     </g>
   </g>
 </svg>
