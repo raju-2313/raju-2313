@@ -128,28 +128,25 @@
 
 ## 🗺️ GitHub Logbook
 
-<table align="center">
+<p align="left">
+  <img src="assets/jinbe-bubble.png" width="420" alt="Jinbe: Steady hands steer through every commit!" title="Jinbe · Helmsman's Watch: Steady hands steer through every commit!" />
+</p>
+
+<p align="center"><img src="assets/github-logbook-top.jpg" width="100%" alt="GitHub Logbook · Activity" /></p>
+<p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
+
+<table align="center" width="100%">
   <tr>
-    <td width="130" align="center" valign="middle">
-      <img src="assets/jinbe.png" width="125" alt="Jinbe" />
+    <td width="68%" align="center" valign="middle">
+      <h3 align="center">My contributions</h3>
+      <img src="https://ghchart.rshah.org/17a2b8/raju-2313" width="100%" alt="Raju's real-time GitHub contribution calendar" title="Raju's real-time GitHub contribution calendar" />
     </td>
-    <td align="center" valign="middle">
-      <b>🌊 Jinbe · Helmsman's Watch</b><br/>
-      <sub>💬 <i>"Steady hands steer through every commit and merge conflict."</i></sub>
-      <br/><br/>
-      <b>🎻 Brook · Voyage Rhythm</b><br/>
-      <sub>💬 <i>"Yohohoho! Keep the streak playing—every green square is another note!"</i></sub>
-    </td>
-    <td width="130" align="center" valign="middle">
-      <img src="assets/brook.png" width="120" alt="Brook" />
+    <td width="32%" align="center" valign="middle">
+      <img src="assets/brook-bubble.png" width="280" alt="Brook: Yohohoho! Keep the commits playing!" title="Brook · Voyage Rhythm: Yohohoho! Keep the commits playing!" />
     </td>
   </tr>
 </table>
 
-<p align="center"><img src="assets/github-logbook-top.jpg" width="100%" alt="GitHub Logbook · Activity" /></p>
-<p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
-<h3 align="center">My contributions</h3>
-<p align="center"><img src="https://ghchart.rshah.org/17a2b8/raju-2313" width="100%" alt="Raju's real-time GitHub contribution calendar" /></p>
 <p align="center"><img src="assets/github-logbook-bottom.jpg" width="100%" alt="Language Mix and Grand Line route map" /></p>
 
 <p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
