@@ -133,7 +133,7 @@
   <img src="assets/jinbe-bubble.png" width="420" alt="Jinbe: Steady hands steer through every commit!" title="Jinbe · Helmsman's Watch: Steady hands steer through every commit!" />
 </p>
 
-<p align="center"><img src="assets/github-logbook-header.jpg" width="100%" alt="GitHub Logbook · Activity" /></p>
+<p align="center"><img src="assets/logbook-header.svg" width="100%" alt="GitHub Logbook · Activity" /></p>
 <p align="center"><img src="assets/logbook-stats.svg" width="100%" alt="Real-time GitHub contributions, current streak, and longest streak" /></p>
 <p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
 
