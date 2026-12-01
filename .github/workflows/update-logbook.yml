@@ -1,0 +1,35 @@
+name: Update GitHub Logbook Stats
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'assets/logbook-stats.svg'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Generate real-time logbook-stats.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/update_logbook.mjs
+      - name: Commit updated stats SVG if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/logbook-stats.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update real-time GitHub Logbook stats"
+            git push
+          fi

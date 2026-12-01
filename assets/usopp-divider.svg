@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" role="img" aria-label="Usopp Pop Green sniper shot divider">
+  <defs>
+    <linearGradient id="vineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2d6a4f" stop-opacity="0.15"/>
+      <stop offset="25%" stop-color="#40916c"/>
+      <stop offset="50%" stop-color="#74c69d"/>
+      <stop offset="75%" stop-color="#40916c"/>
+      <stop offset="100%" stop-color="#2d6a4f" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="popGlow">
+      <stop offset="0%" stop-color="#d8f3dc"/>
+      <stop offset="55%" stop-color="#52b788"/>
+      <stop offset="100%" stop-color="#2d6a4f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes vineFlow { to { stroke-dashoffset: -110; } }
+    @keyframes sniperShot {
+      0%   { transform: translateX(60px) scale(0.8); opacity: 0; }
+      10%  { opacity: 1; }
+      75%  { transform: translateX(1080px) scale(1); opacity: 1; }
+      90%  { transform: translateX(1110px) scale(1.7); opacity: 0.4; }
+      100% { transform: translateX(1120px) scale(2.2); opacity: 0; }
+    }
+    @keyframes bloom {
+      0%, 68% { transform: scale(0.3); opacity: 0.25; }
+      82%     { transform: scale(1.25); opacity: 1; }
+      100%    { transform: scale(0.3); opacity: 0.25; }
+    }
+    .vine { animation: vineFlow 4.5s linear infinite; }
+    .shot { animation: sniperShot 3.6s cubic-bezier(0.25, 0.9, 0.35, 1) infinite; }
+    .bloom { animation: bloom 3.6s ease-out infinite; transform-origin: 1110px 28px; }
+    @media (prefers-reduced-motion: reduce) {
+      .vine, .shot, .bloom { animation: none; }
+    }
+  </style>
+
+  <!-- Vine & Target Line -->
+  <path d="M24,28 Q170,22 316,28 T608,28 T900,28 T1176,28" fill="none" stroke="#1b4332" stroke-width="2.5" opacity="0.45"/>
+  <path class="vine" d="M24,28 Q170,22 316,28 T608,28 T900,28 T1176,28" fill="none" stroke="url(#vineGrad)" stroke-width="2.5" stroke-dasharray="20 12" stroke-linecap="round"/>
+
+  <!-- Target Reticle on Right -->
+  <g transform="translate(1110, 28)" stroke="#74c69d" stroke-width="1.5" fill="none" opacity="0.75">
+    <circle r="13"/>
+    <circle r="6"/>
+    <line x1="-18" y1="0" x2="18" y2="0"/>
+    <line x1="0" y1="-18" x2="0" y2="18"/>
+  </g>
+
+  <!-- Pop Green Bloom -->
+  <g class="bloom" fill="#74c69d" stroke="#1b4332" stroke-width="1.2">
+    <ellipse cx="1110" cy="14" rx="4" ry="8"/>
+    <ellipse cx="1110" cy="42" rx="4" ry="8"/>
+    <ellipse cx="1096" cy="28" rx="8" ry="4"/>
+    <ellipse cx="1124" cy="28" rx="8" ry="4"/>
+  </g>
+
+  <!-- Flying Pop Green Projectile -->
+  <g class="shot">
+    <line x1="-42" y1="28" x2="0" y2="28" stroke="#95d5b2" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="0" cy="28" r="14" fill="url(#popGlow)"/>
+    <circle cx="0" cy="28" r="6" fill="#d8f3dc" stroke="#2d6a4f" stroke-width="1.8"/>
+  </g>
+</svg>

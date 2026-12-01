@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" role="img" aria-label="Sanji Diable Jambe flame divider">
+  <defs>
+    <linearGradient id="diableGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9d0208" stop-opacity="0.15"/>
+      <stop offset="25%" stop-color="#dc2f02"/>
+      <stop offset="50%" stop-color="#faa307"/>
+      <stop offset="75%" stop-color="#dc2f02"/>
+      <stop offset="100%" stop-color="#9d0208" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="fireGlow">
+      <stop offset="0%" stop-color="#fff3b0"/>
+      <stop offset="45%" stop-color="#f48c06"/>
+      <stop offset="100%" stop-color="#d00000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes flameFlow { to { stroke-dashoffset: -140; } }
+    @keyframes kickSweep {
+      0%   { transform: translateX(1130px) scale(0.9); opacity: 0; }
+      12%  { opacity: 1; }
+      85%  { transform: translateX(80px) scale(1.1); opacity: 1; }
+      100% { transform: translateX(50px) scale(0.7); opacity: 0; }
+    }
+    @keyframes emberPulse {
+      0%, 100% { opacity: 0.35; transform: translateY(0px); }
+      50%      { opacity: 1; transform: translateY(-4px); }
+    }
+    .flame-line { animation: flameFlow 3.2s linear infinite; }
+    .kick-fire { animation: kickSweep 3.4s ease-in-out infinite; }
+    .ember { animation: emberPulse 1.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .flame-line, .kick-fire, .ember { animation: none; }
+    }
+  </style>
+
+  <!-- Diable Jambe Flame Line -->
+  <path d="M24,32 Q160,24 296,32 T568,32 T840,32 T1176,32" fill="none" stroke="#6a040f" stroke-width="3" opacity="0.45"/>
+  <path class="flame-line" d="M24,32 Q160,24 296,32 T568,32 T840,32 T1176,32" fill="none" stroke="url(#diableGrad)" stroke-width="3" stroke-dasharray="32 14" stroke-linecap="round"/>
+
+  <!-- Dancing Embers -->
+  <g class="ember" fill="#faa307">
+    <circle cx="240" cy="22" r="2.5"/>
+    <circle cx="480" cy="20" r="2"/>
+    <circle cx="720" cy="23" r="2.8"/>
+    <circle cx="940" cy="21" r="2.2"/>
+  </g>
+
+  <!-- Sweeping Diable Jambe Flame -->
+  <g class="kick-fire">
+    <path d="M0,32 L58,28 L46,35 Z" fill="#f48c06" opacity="0.65"/>
+    <circle cx="0" cy="30" r="18" fill="url(#fireGlow)"/>
+    <path d="M-8,34 C-10,22 -2,14 2,10 C1,18 6,20 8,28 C10,35 4,40 -2,40 C-6,40 -8,37 -8,34 Z" fill="#faa307" stroke="#9d0208" stroke-width="1.4"/>
+    <path d="M-4,34 C-5,27 0,21 2,19 C3,24 5,26 5,31 C5,35 2,37 -1,37 C-3,37 -4,36 -4,34 Z" fill="#fff3b0"/>
+  </g>
+</svg>

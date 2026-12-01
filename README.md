@@ -18,39 +18,38 @@
 | **Sunny Thumbnails** | *"Make it hit like a movie."* — Cinematic interactive portfolio redesign showcasing 57 thumbnails with smooth motion. | `JavaScript` `CSS` `HTML` | [Live](https://sunny-thumbnails-portfolio.vercel.app) · [Code](https://github.com/raju-2313/redesign-portfolio-sunny-thumbnails) |
 | **Smart Trolley** | *"Skip the checkout line."* — Self-checkout web app with barcode scanning, running totals, and a QR-based payment flow. | `JavaScript` `HTML` `CSS` | [Live](https://smarttrolley05.netlify.app/) · [Code](https://github.com/raju-2313/smarttrolley40) |
 
-<table align="center">
+<p align="center"><img src="assets/usopp-divider.svg" width="100%" alt="Usopp Pop Green sniper shot divider" /></p>
+
+<table align="center" width="100%">
   <tr>
-    <td width="50%" valign="middle">
-      <table width="100%">
-        <tr>
-          <td width="130" align="center" valign="middle">
-            <img src="assets/usopp.png" width="120" alt="Usopp" />
-          </td>
-          <td valign="middle">
-            <b>🎯 Usopp · Live Demos &amp; Experiments</b><br/>
-            <sub>💬 <i>"Every live demo here was aimed, tested, and shipped to actually work!"</i></sub><br/><br/>
-            • <a href="https://smarttrolley05.netlify.app/">Smart Trolley Live ↗</a><br/>
-            • <a href="https://sunny-thumbnails-portfolio.vercel.app">Sunny Thumbnails ↗</a><br/>
-            • <a href="https://github.com/raju-2313/PIXELHACK-2.0">PIXELHACK 2.0 ↗</a>
-          </td>
-        </tr>
-      </table>
+    <td width="48%" align="center" valign="middle">
+      <img src="assets/usopp-bubble.png" width="380" alt="Usopp: Every live demo here was aimed & shipped!" title="Usopp · Live Demos & Experiments" />
     </td>
-    <td width="50%" valign="middle">
-      <table width="100%">
-        <tr>
-          <td valign="middle">
-            <b>🍳 Sanji · UI Craft &amp; Presentation</b><br/>
-            <sub>💬 <i>"Presentation matters—never serve half-baked UI to your users!"</i></sub><br/><br/>
-            • GSAP scroll choreography &amp; reduced-motion care<br/>
-            • Clean, responsive layouts across desktop &amp; mobile<br/>
-            • <a href="https://portfolio-sooty-ten-0qmgzn5nns.vercel.app">See the Full Menu ↗</a>
-          </td>
-          <td width="115" align="center" valign="middle">
-            <img src="assets/sanji.png" width="100" alt="Sanji" />
-          </td>
-        </tr>
-      </table>
+    <td width="52%" valign="middle">
+      <h3>🎯 Usopp · Live Demos &amp; Experiments</h3>
+      <ul>
+        <li><a href="https://smarttrolley05.netlify.app/"><b>Smart Trolley Live ↗</b></a> — Barcode scanning &amp; QR checkout</li>
+        <li><a href="https://sunny-thumbnails-portfolio.vercel.app"><b>Sunny Thumbnails ↗</b></a> — 57-thumbnail interactive showcase</li>
+        <li><a href="https://github.com/raju-2313/PIXELHACK-2.0"><b>PIXELHACK 2.0 ↗</b></a> — Hackathon build &amp; experiments</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/sanji-divider.svg" width="100%" alt="Sanji Diable Jambe flame divider" /></p>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="52%" valign="middle">
+      <h3>🍳 Sanji · UI Craft &amp; Presentation</h3>
+      <ul>
+        <li>GSAP scroll choreography &amp; reduced-motion care</li>
+        <li>Clean, responsive layouts across desktop &amp; mobile</li>
+        <li><a href="https://portfolio-sooty-ten-0qmgzn5nns.vercel.app"><b>See the Full Menu ↗</b></a> — Personal Portfolio</li>
+      </ul>
+    </td>
+    <td width="48%" align="center" valign="middle">
+      <img src="assets/sanji-bubble.png" width="360" alt="Sanji: Presentation matters! Never serve raw UI!" title="Sanji · UI Craft & Presentation" />
     </td>
   </tr>
 </table>
@@ -132,7 +131,8 @@
   <img src="assets/jinbe-bubble.png" width="420" alt="Jinbe: Steady hands steer through every commit!" title="Jinbe · Helmsman's Watch: Steady hands steer through every commit!" />
 </p>
 
-<p align="center"><img src="assets/github-logbook-top.jpg" width="100%" alt="GitHub Logbook · Activity" /></p>
+<p align="center"><img src="assets/github-logbook-header.jpg" width="100%" alt="GitHub Logbook · Activity" /></p>
+<p align="center"><img src="assets/logbook-stats.svg" width="100%" alt="Real-time GitHub contributions, current streak, and longest streak" /></p>
 <p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
 
 <table align="center" width="100%">
