@@ -2,11 +2,13 @@
 
 <p align="center"><img src="https://one-piece.com/op/guidetothevoyage/assets/images/top/charactor.png" width="100%" alt="Official Straw Hat Pirates crew illustration from ONE PIECE.com" /></p>
 
+<p align="center"><img src="assets/route-divider.svg" width="100%" alt="Animated route line across the Grand Line" /></p>
 <h2 align="center">A builder from Sangli. A Straw Hat at heart.</h2>
 <p align="center">I'm Raju Kumbhar, a student and self-taught web developer from Maharashtra, India. I learn by building useful web apps, expressive interfaces and tools that solve real problems. One Piece is my favourite anime: curiosity, freedom and a crew worth growing with.</p>
 
 <p align="center"><a href="https://portfoliov12.netlify.app/">EXPLORE MY PORTFOLIO ↗</a> · <a href="#wanted-projects">THE BOUNTY BOARD</a> · <a href="#the-straw-hat-crew">MEET THE CREW</a></p>
 
+<p align="center"><img src="assets/route-divider.svg" width="100%" alt="Animated route line across the Grand Line" /></p>
 ## Wanted projects
 <p><img src="assets/bounties.svg" width="100%" alt="Franky's shipyard. Selected projects built to leave the harbour." /></p>
 
@@ -17,6 +19,7 @@
 | **Smart Trolley** | Self-checkout web app with barcode scanning, running totals and a QR-based payment flow. | [Live demo](https://smarttrolley05.netlify.app/) · [Code](https://github.com/raju-2313/smarttrolley40) |
 | **Sunny Thumbnails** | Cinematic interactive portfolio redesign showcasing 57 thumbnails. | [Live demo](https://sunny-thumbnails-portfolio.vercel.app/) · [Code](https://github.com/raju-2313/redesign-portfolio-sunny-thumbnails) |
 
+<p align="center"><img src="assets/route-divider.svg" width="100%" alt="Animated route line across the Grand Line" /></p>
 ## On my workbench
 <p><img src="assets/arsenal.svg" width="100%" alt="Zoro's training deck. Tools behind the voyage." /></p>
 
@@ -27,6 +30,7 @@
 
 These are tools represented in my projects and portfolio. I'm still learning, building and improving through practice.
 
+<p align="center"><img src="assets/route-divider.svg" width="100%" alt="Animated route line across the Grand Line" /></p>
 <details><summary><b>🧭 Nami's chart room · How I approach a project</b></summary>
 
 Start with the problem. Map the user flow. Build a small working version, then improve it. I use AI as an assistive development tool, with human review and responsibility for what ships. See [my portfolio](https://portfoliov12.netlify.app/).
@@ -37,6 +41,13 @@ Start with the problem. Map the user flow. Build a small working version, then i
 **Donar** is a platform built by **Swaliya Mujawar**. My contribution focused on frontend debugging, authentication-flow issues and production readiness. [Explore Donar](https://donarwebsite-c16d.vercel.app/).
 </details>
 
+<p align="center"><img src="assets/route-divider.svg" width="100%" alt="Animated route line across the Grand Line" /></p>
+## The Log Pose · Contributions
+
+<p align="center"><img src="https://ghchart.rshah.org/17a2b8/raju-2313" width="100%" alt="Raju's GitHub contribution calendar, tinted Grand Line teal" /></p>
+<p align="center"><sub>Each square marks a day on the voyage. The calendar is generated from GitHub contribution activity.</sub></p>
+
+<p align="center"><img src="assets/route-divider.svg" width="100%" alt="Animated route line across the Grand Line" /></p>
 ## The Straw Hat crew
 <p align="center"><img src="https://one-piece.com/op/guidetothevoyage/assets/images/top/charactor.png" width="100%" alt="The Straw Hat crew, together on the voyage." /></p>
 
