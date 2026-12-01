@@ -33,30 +33,7 @@
 
 <p align="center"><img src="assets/ship-armory.jpg" width="100%" alt="The Armory · Tools & Stack — Zoro's three-sword style" /></p>
 
-<p align="center"><b>Frontend &amp; Motion</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,html,css,tailwind,vite" alt="TypeScript, JavaScript, Next.js, React, HTML, CSS, Tailwind CSS, Vite" />
-</p>
-
-<p align="center"><b>Backend &amp; Databases</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,nodejs,postgres,supabase,sqlite,docker" alt="Python, Node.js, PostgreSQL, Supabase, SQLite, Docker" />
-</p>
-
-<p align="center"><b>AI Tools, Automation &amp; Workflow</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,netlify,vscode" alt="Git, GitHub, GitHub Actions, Vercel, Netlify, VS Code" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/OpenAI-0b2634?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Gemini-0b2634?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/Claude-0b2634?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Anthropic Claude" />
-  <img src="https://img.shields.io/badge/GSAP-0b2634?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP" />
-  <img src="https://img.shields.io/badge/Playwright-0b2634?style=for-the-badge&logo=playwright&logoColor=2EAD33" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Chrome_MV3-0b2634?style=for-the-badge&logo=googlechrome&logoColor=4285F4" alt="Chrome Extensions MV3" />
-</p>
-
-> 🩺 **Tony Tony Chopper (Doctor):** *"Every bug gets patched, every edge case gets checked—and there's always room to learn more on the next island!"*
+<p align="center"><img src="assets/chopper-stack.svg" width="100%" alt="Tony Tony Chopper surrounded by Frontend & Motion, Backend & Data, and AI Tools & Automation stack" /></p>
 
 <p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
 
