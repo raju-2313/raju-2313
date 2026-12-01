@@ -21,41 +21,17 @@
 | **Sunny Thumbnails** | *"Make it hit like a movie."* — Cinematic interactive portfolio redesign showcasing 57 thumbnails with smooth motion. | `JavaScript` `CSS` `HTML` | [Live](https://sunny-thumbnails-portfolio.vercel.app) · [Code](https://github.com/raju-2313/redesign-portfolio-sunny-thumbnails) |
 | **Smart Trolley** | *"Skip the checkout line."* — Self-checkout web app with barcode scanning, running totals, and a QR-based payment flow. | `JavaScript` `HTML` `CSS` | [Live](https://smarttrolley05.netlify.app/) · [Code](https://github.com/raju-2313/smarttrolley40) |
 
-<p align="center"><img src="assets/usopp-divider.svg" width="100%" alt="Usopp Pop Green sniper shot divider" /></p>
+<p align="center"><img src="assets/usopp-card.svg" width="100%" alt="Usopp · Live Demos & Experiments with revolving green Pop Green energy border" /></p>
+<p align="center">
+  <a href="https://smarttrolley05.netlify.app/"><img src="https://img.shields.io/badge/Smart_Trolley_Live-1b4332?style=for-the-badge&logo=netlify&logoColor=74c69d" alt="Smart Trolley Live" /></a>
+  <a href="https://sunny-thumbnails-portfolio.vercel.app"><img src="https://img.shields.io/badge/Sunny_Thumbnails-1b4332?style=for-the-badge&logo=vercel&logoColor=74c69d" alt="Sunny Thumbnails" /></a>
+  <a href="https://github.com/raju-2313/PIXELHACK-2.0"><img src="https://img.shields.io/badge/PIXELHACK_2.0-1b4332?style=for-the-badge&logo=github&logoColor=74c69d" alt="PIXELHACK 2.0" /></a>
+</p>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="48%" align="center" valign="middle">
-      <img src="assets/usopp-bubble.png" width="380" alt="Usopp: Every live demo here was aimed & shipped!" title="Usopp · Live Demos & Experiments" />
-    </td>
-    <td width="52%" valign="middle">
-      <h3>🎯 Usopp · Live Demos &amp; Experiments</h3>
-      <ul>
-        <li><a href="https://smarttrolley05.netlify.app/"><b>Smart Trolley Live ↗</b></a> — Barcode scanning &amp; QR checkout</li>
-        <li><a href="https://sunny-thumbnails-portfolio.vercel.app"><b>Sunny Thumbnails ↗</b></a> — 57-thumbnail interactive showcase</li>
-        <li><a href="https://github.com/raju-2313/PIXELHACK-2.0"><b>PIXELHACK 2.0 ↗</b></a> — Hackathon build &amp; experiments</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<p align="center"><img src="assets/sanji-divider.svg" width="100%" alt="Sanji Diable Jambe flame divider" /></p>
-
-<table align="center" width="100%">
-  <tr>
-    <td width="52%" valign="middle">
-      <h3>🍳 Sanji · UI Craft &amp; Presentation</h3>
-      <ul>
-        <li>GSAP scroll choreography &amp; reduced-motion care</li>
-        <li>Clean, responsive layouts across desktop &amp; mobile</li>
-        <li><a href="https://portfolio-sooty-ten-0qmgzn5nns.vercel.app"><b>See the Full Menu ↗</b></a> — Personal Portfolio</li>
-      </ul>
-    </td>
-    <td width="48%" align="center" valign="middle">
-      <img src="assets/sanji-bubble.png" width="360" alt="Sanji: Presentation matters! Never serve raw UI!" title="Sanji · UI Craft & Presentation" />
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="assets/sanji-card.svg" width="100%" alt="Sanji · UI Craft & Presentation with revolving red Diable Jambe fire border" /></p>
+<p align="center">
+  <a href="https://portfolio-sooty-ten-0qmgzn5nns.vercel.app"><img src="https://img.shields.io/badge/Explore_Full_Portfolio-6a040f?style=for-the-badge&logo=vercel&logoColor=ffb703" alt="Explore Full Portfolio" /></a>
+</p>
 
 <details><summary><b>📚 Nico Robin (Archaeologist) · Collaboration &amp; Archive</b></summary>
 
