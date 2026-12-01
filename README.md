@@ -11,29 +11,44 @@
 
 <p align="center"><img src="assets/bounty-board.jpg" width="100%" alt="The Bounty Board · Built Projects — Franky showcasing Raju's ships" /></p>
 
-<p align="center"><img src="assets/cards/context-capture.svg" width="100%" alt="ContextCapture" /></p>
-<p align="center"><a href="https://github.com/raju-2313/context-capture">Code ↗</a></p>
-
-<p align="center"><img src="assets/cards/hcc-autoengage.svg" width="100%" alt="HCC-AutoEngage" /></p>
-<p align="center"><a href="https://github.com/raju-2313/HCC-AutoEngage">Code ↗</a></p>
-
-<p align="center"><img src="assets/cards/personal-portfolio.svg" width="100%" alt="Personal Portfolio" /></p>
-<p align="center"><a href="https://portfolio-sooty-ten-0qmgzn5nns.vercel.app">Live ↗</a> · <a href="https://github.com/raju-2313/Portfolio">Code ↗</a></p>
-
-<p align="center"><img src="assets/cards/sunny-thumbnails.svg" width="100%" alt="Sunny Thumbnails" /></p>
-<p align="center"><a href="https://sunny-thumbnails-portfolio.vercel.app">Live ↗</a> · <a href="https://github.com/raju-2313/redesign-portfolio-sunny-thumbnails">Code ↗</a></p>
-
-<p align="center"><img src="assets/cards/smart-trolley.svg" width="100%" alt="Smart Trolley" /></p>
-<p align="center"><a href="https://smarttrolley05.netlify.app/">Live ↗</a> · <a href="https://github.com/raju-2313/smarttrolley40">Code ↗</a></p>
-
-<p align="center"><img src="assets/cards/scope-snap.svg" width="100%" alt="Scope-snap" /></p>
-<p align="center"><a href="https://github.com/raju-2313/Scope-snap">Code ↗</a></p>
-
-<p align="center"><img src="assets/cards/krishilense.svg" width="100%" alt="krishilense" /></p>
-<p align="center"><a href="https://github.com/raju-2313/krishilense">Code ↗</a></p>
-
-<p align="center"><img src="assets/cards/textilecalc-final.svg" width="100%" alt="textilecalc-final" /></p>
-<p align="center"><a href="https://github.com/raju-2313/textilecalc-final">Code ↗</a></p>
+<table align="center" width="100%">
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <img src="assets/cards/context-capture.svg" width="100%" alt="ContextCapture" /><br/>
+      <a href="https://github.com/raju-2313/context-capture">Code ↗</a>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="assets/cards/hcc-autoengage.svg" width="100%" alt="HCC-AutoEngage" /><br/>
+      <a href="https://github.com/raju-2313/HCC-AutoEngage">Code ↗</a>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="assets/cards/personal-portfolio.svg" width="100%" alt="Personal Portfolio" /><br/>
+      <a href="https://portfolio-sooty-ten-0qmgzn5nns.vercel.app">Live ↗</a> · <a href="https://github.com/raju-2313/Portfolio">Code ↗</a>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="assets/cards/sunny-thumbnails.svg" width="100%" alt="Sunny Thumbnails" /><br/>
+      <a href="https://sunny-thumbnails-portfolio.vercel.app">Live ↗</a> · <a href="https://github.com/raju-2313/redesign-portfolio-sunny-thumbnails">Code ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <img src="assets/cards/smart-trolley.svg" width="100%" alt="Smart Trolley" /><br/>
+      <a href="https://smarttrolley05.netlify.app/">Live ↗</a> · <a href="https://github.com/raju-2313/smarttrolley40">Code ↗</a>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="assets/cards/scope-snap.svg" width="100%" alt="Scope-snap" /><br/>
+      <a href="https://github.com/raju-2313/Scope-snap">Code ↗</a>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="assets/cards/krishilense.svg" width="100%" alt="krishilense" /><br/>
+      <a href="https://github.com/raju-2313/krishilense">Code ↗</a>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="assets/cards/textilecalc-final.svg" width="100%" alt="textilecalc-final" /><br/>
+      <a href="https://github.com/raju-2313/textilecalc-final">Code ↗</a>
+    </td>
+  </tr>
+</table>
 
 <p align="center"><img src="assets/cards/hcc-organization.svg" width="100%" alt="HackerRank Campus Crew (HCC)" /></p>
 <p align="center"><a href="https://github.com/raju-2313/HCC">Code ↗</a></p>
