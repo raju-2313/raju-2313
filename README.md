@@ -149,7 +149,7 @@
   <img src="assets/robin-bubble.png" width="380" alt="Nico Robin: Every language tells a story—see the Grand Line mix!" title="Nico Robin · Archaeologist" />
 </p>
 
-<p align="center"><img src="assets/github-logbook-bottom.jpg" width="100%" alt="Language Mix and Grand Line route map" /></p>
+<p align="center"><img src="assets/github-logbook-bottom.png" width="100%" alt="Language Mix and Grand Line route map" /></p>
 
 <p align="center"><img src="assets/ship-divider.svg" width="100%" alt="Animated blue ocean wave with a pirate ship sailing back and forth" /></p>
 
