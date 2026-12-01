@@ -74,4 +74,13 @@ I'm here to learn, make useful things and keep getting better at the craft. The 
 <p align="center"><a href="https://portfoliov12.netlify.app/">EXPLORE MY WORLD ↗</a> · <a href="https://github.com/raju-2313?tab=repositories">FIND YOUR NEXT ISLAND →</a></p>
 <p align="center"><img src="assets/farewell.svg" width="100%" alt="The next island is another idea. Thanks for sailing by." /></p>
 
+<p align="center"><img src="assets/route-divider.svg" width="100%" alt="Animated route line across the Grand Line" /></p>
+
+<p align="center"><img src="assets/github-logbook-top.jpg" width="100%" alt="GitHub Logbook · Activity" /></p>
+<p align="center"><img src="https://ghchart.rshah.org/17a2b8/raju-2313" width="100%" alt="Raju's real-time GitHub contribution calendar" /></p>
+<p align="center"><img src="assets/github-logbook-bottom.jpg" width="100%" alt="Language Mix and Grand Line route map" /></p>
+
+<p align="center"><img src="assets/lets-connect.jpg" width="100%" alt="Let's Connect · Open Waters — Building something interesting? Let's talk." /></p>
+<p align="center"><a href="mailto:25ucs015@dkte.ac.in">EMAIL ↗</a> · <a href="https://www.linkedin.com/in/raju-kumbhar-72049a378/">LINKEDIN ↗</a> · <a href="https://github.com/raju-2313">GITHUB ↗</a> · <a href="https://www.instagram.com/rajuk_2313/">INSTAGRAM ↗</a></p>
+
 <sub>Unofficial One Piece fan tribute. Character names belong to their rights holders. This profile is not affiliated with or endorsed by One Piece. Motion respects reduced-motion preferences where supported.</sub>
