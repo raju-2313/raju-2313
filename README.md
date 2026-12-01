@@ -14,48 +14,39 @@
 <table align="center" width="100%" cellspacing="0" cellpadding="4">
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/cards/context-capture.svg" width="100%" alt="ContextCapture" /><br/>
-      <a href="https://github.com/raju-2313/context-capture">Code ↗</a>
+      <a href="https://github.com/raju-2313/context-capture"><img src="assets/cards/context-capture.svg" width="100%" alt="ContextCapture" /></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/cards/hcc-autoengage.svg" width="100%" alt="HCC-AutoEngage" /><br/>
-      <a href="https://github.com/raju-2313/HCC-AutoEngage">Code ↗</a>
+      <a href="https://github.com/raju-2313/HCC-AutoEngage"><img src="assets/cards/hcc-autoengage.svg" width="100%" alt="HCC-AutoEngage" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/cards/personal-portfolio.svg" width="100%" alt="Personal Portfolio" /><br/>
-      <a href="https://portfolio-sooty-ten-0qmgzn5nns.vercel.app">Live ↗</a> · <a href="https://github.com/raju-2313/Portfolio">Code ↗</a>
+      <a href="https://github.com/raju-2313/Portfolio"><img src="assets/cards/personal-portfolio.svg" width="100%" alt="Personal Portfolio" /></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/cards/sunny-thumbnails.svg" width="100%" alt="Sunny Thumbnails" /><br/>
-      <a href="https://sunny-thumbnails-portfolio.vercel.app">Live ↗</a> · <a href="https://github.com/raju-2313/redesign-portfolio-sunny-thumbnails">Code ↗</a>
+      <a href="https://github.com/raju-2313/redesign-portfolio-sunny-thumbnails"><img src="assets/cards/sunny-thumbnails.svg" width="100%" alt="Sunny Thumbnails" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/cards/smart-trolley.svg" width="100%" alt="Smart Trolley" /><br/>
-      <a href="https://smarttrolley05.netlify.app/">Live ↗</a> · <a href="https://github.com/raju-2313/smarttrolley40">Code ↗</a>
+      <a href="https://github.com/raju-2313/smarttrolley40"><img src="assets/cards/smart-trolley.svg" width="100%" alt="Smart Trolley" /></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/cards/scope-snap.svg" width="100%" alt="Scope-snap" /><br/>
-      <a href="https://github.com/raju-2313/Scope-snap">Code ↗</a>
+      <a href="https://github.com/raju-2313/Scope-snap"><img src="assets/cards/scope-snap.svg" width="100%" alt="Scope-snap" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/cards/krishilense.svg" width="100%" alt="krishilense" /><br/>
-      <a href="https://github.com/raju-2313/krishilense">Code ↗</a>
+      <a href="https://github.com/raju-2313/krishilense"><img src="assets/cards/krishilense.svg" width="100%" alt="krishilense" /></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/cards/textilecalc-final.svg" width="100%" alt="textilecalc-final" /><br/>
-      <a href="https://github.com/raju-2313/textilecalc-final">Code ↗</a>
+      <a href="https://github.com/raju-2313/textilecalc-final"><img src="assets/cards/textilecalc-final.svg" width="100%" alt="textilecalc-final" /></a>
     </td>
   </tr>
 </table>
 
-<p align="center"><img src="assets/cards/hcc-organization.svg" width="100%" alt="HackerRank Campus Crew (HCC)" /></p>
-<p align="center"><a href="https://github.com/raju-2313/HCC">Code ↗</a></p>
+<p align="center"><a href="https://github.com/raju-2313/HCC"><img src="assets/cards/hcc-organization.svg" width="100%" alt="HackerRank Campus Crew (HCC)" /></a></p>
 
 <p align="center"><img src="assets/usopp-card.svg" width="100%" alt="Usopp · Live Demos & Experiments with revolving green Pop Green energy border" /></p>
 <p align="center">
