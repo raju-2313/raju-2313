@@ -1,13 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-labelledby="sd-title sd-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 88" width="1200" height="88" role="img" aria-labelledby="sd-title sd-desc">
   <title id="sd-title">Grand Line Sailing Divider</title>
-  <desc id="sd-desc">A flowing blue ocean line with a pirate ship sailing from right to left, pausing, and returning from left to right.</desc>
+  <desc id="sd-desc">Layered flowing ocean waves with variable-speed currents and a pirate ship sailing back and forth.</desc>
   <defs>
-    <linearGradient id="oceanLine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0f4c5c" stop-opacity="0.25"/>
-      <stop offset="15%" stop-color="#17a2b8"/>
+    <linearGradient id="deepSea" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b3847" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#0f4c5c" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#156b80" stop-opacity="0.9"/>
+      <stop offset="88%" stop-color="#0f4c5c" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0b3847" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="midWave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#17a2b8" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#17a2b8" stop-opacity="0.9"/>
       <stop offset="50%" stop-color="#38c6d9"/>
-      <stop offset="85%" stop-color="#17a2b8"/>
-      <stop offset="100%" stop-color="#0f4c5c" stop-opacity="0.25"/>
+      <stop offset="85%" stop-color="#17a2b8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#17a2b8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="crestFoam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bdf3fc" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#9be9f5" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#e8fbff" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#9be9f5" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#bdf3fc" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="shipSail" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#fff8e8"/>
@@ -16,42 +30,60 @@
   </defs>
 
   <style>
-    @keyframes flow {
-      to { stroke-dashoffset: -120; }
+    @keyframes swellSlow {
+      0%   { transform: translateX(0px) translateY(0px); }
+      50%  { transform: translateX(-60px) translateY(2px); }
+      100% { transform: translateX(-120px) translateY(0px); }
+    }
+    @keyframes swellMed {
+      0%   { stroke-dashoffset: 0; transform: translateY(0px); }
+      50%  { transform: translateY(-1.8px); }
+      100% { stroke-dashoffset: -180; transform: translateY(0px); }
+    }
+    @keyframes swellFast {
+      0%   { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -240; }
     }
     @keyframes voyage {
-      0%   { transform: translateX(1090px) scaleX(1); }
-      42%  { transform: translateX(90px) scaleX(1); }
-      48%  { transform: translateX(90px) scaleX(1); }
-      50%  { transform: translateX(90px) scaleX(-1); }
-      92%  { transform: translateX(1090px) scaleX(-1); }
-      98%  { transform: translateX(1090px) scaleX(-1); }
-      100% { transform: translateX(1090px) scaleX(1); }
+      0%   { transform: translateX(1100px) scaleX(1); }
+      8%   { transform: translateX(1030px) scaleX(1); }
+      26%  { transform: translateX(580px) scaleX(1); }
+      41%  { transform: translateX(115px) scaleX(1); }
+      47%  { transform: translateX(95px) scaleX(1); }
+      50%  { transform: translateX(95px) scaleX(-1); }
+      58%  { transform: translateX(175px) scaleX(-1); }
+      76%  { transform: translateX(640px) scaleX(-1); }
+      91%  { transform: translateX(1080px) scaleX(-1); }
+      97%  { transform: translateX(1100px) scaleX(-1); }
+      100% { transform: translateX(1100px) scaleX(1); }
     }
     @keyframes bob {
-      0%, 100% { transform: translateY(0px) rotate(0deg); }
-      50%      { transform: translateY(-2.5px) rotate(-1.5deg); }
+      0%, 100% { transform: translateY(0px) rotate(-1deg); }
+      50%      { transform: translateY(-3px) rotate(1.8deg); }
     }
-    .flow-line { animation: flow 4s linear infinite; }
-    .flow-shimmer { animation: flow 2.8s linear infinite; }
-    .ship-travel { animation: voyage 16s ease-in-out infinite; }
-    .ship-bob { animation: bob 2.2s ease-in-out infinite; transform-origin: 0px 44px; }
+    .wave-back  { animation: swellSlow 7.5s ease-in-out infinite alternate; }
+    .wave-mid   { animation: swellMed 4.6s ease-in-out infinite; }
+    .wave-front { animation: swellFast 3.1s linear infinite; }
+    .ship-travel { animation: voyage 18s ease-in-out infinite; }
+    .ship-bob    { animation: bob 2.4s ease-in-out infinite; transform-origin: 0px 46px; }
     @media (prefers-reduced-motion: reduce) {
-      .flow-line, .flow-shimmer, .ship-travel, .ship-bob { animation: none; }
+      .wave-back, .wave-mid, .wave-front, .ship-travel, .ship-bob { animation: none; }
       .ship-travel { transform: translateX(600px); }
     }
   </style>
 
-  <!-- Flowing Blue Ocean Line -->
-  <path d="M20,54 Q140,46 260,54 T500,54 T740,54 T980,54 T1180,54" fill="none" stroke="#115e70" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
-  <path class="flow-line" d="M20,54 Q140,46 260,54 T500,54 T740,54 T980,54 T1180,54" fill="none" stroke="url(#oceanLine)" stroke-width="3" stroke-dasharray="28 12" stroke-linecap="round"/>
-  <path class="flow-shimmer" d="M40,60 Q160,54 280,60 T520,60 T760,60 T1000,60 T1160,60" fill="none" stroke="#6ee0f0" stroke-width="1.4" stroke-dasharray="14 26" stroke-linecap="round" opacity="0.65"/>
+  <!-- Back Ocean Swell (filled water band) -->
+  <path class="wave-back" d="M-20,60 Q45,50 110,60 T240,60 T370,60 T500,60 T630,60 T760,60 T890,60 T1020,60 T1150,60 T1280,60 T1410,60 L1410,86 L-20,86 Z" fill="url(#deepSea)" opacity="0.55"/>
 
-  <!-- Pirate Ship Sailing Along the Line (facing left by default) -->
+  <!-- Mid Flowing Wave -->
+  <path d="M10,58 Q100,48 190,58 T370,58 T550,58 T730,58 T910,58 T1090,58 T1190,58" fill="none" stroke="#115e70" stroke-width="4.5" stroke-linecap="round" opacity="0.55"/>
+  <path class="wave-mid" d="M10,58 Q100,48 190,58 T370,58 T550,58 T730,58 T910,58 T1090,58 T1190,58" fill="none" stroke="url(#midWave)" stroke-width="3.2" stroke-dasharray="38 14" stroke-linecap="round"/>
+
+  <!-- Pirate Ship Sailing Along the Waves -->
   <g class="ship-travel">
     <g class="ship-bob" stroke="#231409" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
       <!-- Wake behind ship -->
-      <path d="M26,53 Q38,50 48,54 M30,57 Q44,54 56,57" fill="none" stroke="#9be9f5" stroke-width="1.6" opacity="0.85"/>
+      <path d="M26,53 Q40,49 54,54 M30,58 Q46,54 62,58" fill="none" stroke="#b8f2fc" stroke-width="1.8" opacity="0.9"/>
       <!-- Hull -->
       <path d="M-28,44 L26,44 L20,55 L-20,55 Z" fill="#8b552b"/>
       <path d="M-24,48 L24,48" stroke="#4d2c12" stroke-width="1.3"/>
@@ -71,4 +103,8 @@
       <path d="M-21,23 L-31,34 L-21,36 Z" fill="#efe2c4"/>
     </g>
   </g>
+
+  <!-- Foreground Foam & Ripples -->
+  <path class="wave-front" d="M20,65 Q120,57 220,65 T420,65 T620,65 T820,65 T1020,65 T1180,65" fill="none" stroke="url(#crestFoam)" stroke-width="2" stroke-dasharray="22 26" stroke-linecap="round" opacity="0.8"/>
+  <path class="wave-mid" d="M35,73 Q145,67 255,73 T475,73 T695,73 T915,73 T1165,73" fill="none" stroke="#38c6d9" stroke-width="1.5" stroke-dasharray="16 28" stroke-linecap="round" opacity="0.55"/>
 </svg>
