@@ -11,13 +11,32 @@
 
 <p align="center"><img src="assets/bounty-board.jpg" width="100%" alt="The Bounty Board · Built Projects — Franky showcasing Raju's ships" /></p>
 
-| Ship / Project | Guided Walkthrough & What It Does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **ContextCapture** | *"Need to remember what you found across 20 open tabs?"* — Local-first Chrome MV3 extension that captures selected text, deduplicated screenshots, links & notes per tab context in IndexedDB. | `TypeScript` `Preact` `Vite` | [Code](https://github.com/raju-2313/context-capture) |
-| **HCC-AutoEngage** | *"Built for the community crew."* — Open-source engagement & workflow automation initiative maintained for the HackerRank Campus Crew. | `JavaScript` `PostgreSQL` | [Code](https://github.com/raju-2313/HCC-AutoEngage) |
-| **Personal Portfolio** | *"Want the full story?"* — Interactive developer portfolio showcasing projects and growth with GSAP scroll reveals and reduced-motion support. | `CSS` `JavaScript` `GSAP` | [Live](https://portfolio-sooty-ten-0qmgzn5nns.vercel.app) · [Code](https://github.com/raju-2313/Portfolio) |
-| **Sunny Thumbnails** | *"Make it hit like a movie."* — Cinematic interactive portfolio redesign showcasing 57 thumbnails with smooth motion. | `JavaScript` `CSS` `HTML` | [Live](https://sunny-thumbnails-portfolio.vercel.app) · [Code](https://github.com/raju-2313/redesign-portfolio-sunny-thumbnails) |
-| **Smart Trolley** | *"Skip the checkout line."* — Self-checkout web app with barcode scanning, running totals, and a QR-based payment flow. | `JavaScript` `HTML` `CSS` | [Live](https://smarttrolley05.netlify.app/) · [Code](https://github.com/raju-2313/smarttrolley40) |
+<p align="center"><img src="assets/cards/context-capture.svg" width="100%" alt="ContextCapture" /></p>
+<p align="center"><a href="https://github.com/raju-2313/context-capture">Code ↗</a></p>
+
+<p align="center"><img src="assets/cards/hcc-autoengage.svg" width="100%" alt="HCC-AutoEngage" /></p>
+<p align="center"><a href="https://github.com/raju-2313/HCC-AutoEngage">Code ↗</a></p>
+
+<p align="center"><img src="assets/cards/personal-portfolio.svg" width="100%" alt="Personal Portfolio" /></p>
+<p align="center"><a href="https://portfolio-sooty-ten-0qmgzn5nns.vercel.app">Live ↗</a> · <a href="https://github.com/raju-2313/Portfolio">Code ↗</a></p>
+
+<p align="center"><img src="assets/cards/sunny-thumbnails.svg" width="100%" alt="Sunny Thumbnails" /></p>
+<p align="center"><a href="https://sunny-thumbnails-portfolio.vercel.app">Live ↗</a> · <a href="https://github.com/raju-2313/redesign-portfolio-sunny-thumbnails">Code ↗</a></p>
+
+<p align="center"><img src="assets/cards/smart-trolley.svg" width="100%" alt="Smart Trolley" /></p>
+<p align="center"><a href="https://smarttrolley05.netlify.app/">Live ↗</a> · <a href="https://github.com/raju-2313/smarttrolley40">Code ↗</a></p>
+
+<p align="center"><img src="assets/cards/scope-snap.svg" width="100%" alt="Scope-snap" /></p>
+<p align="center"><a href="https://github.com/raju-2313/Scope-snap">Code ↗</a></p>
+
+<p align="center"><img src="assets/cards/krishilense.svg" width="100%" alt="krishilense" /></p>
+<p align="center"><a href="https://github.com/raju-2313/krishilense">Code ↗</a></p>
+
+<p align="center"><img src="assets/cards/textilecalc-final.svg" width="100%" alt="textilecalc-final" /></p>
+<p align="center"><a href="https://github.com/raju-2313/textilecalc-final">Code ↗</a></p>
+
+<p align="center"><img src="assets/cards/hcc-organization.svg" width="100%" alt="HackerRank Campus Crew (HCC)" /></p>
+<p align="center"><a href="https://github.com/raju-2313/HCC">Code ↗</a></p>
 
 <p align="center"><img src="assets/usopp-card.svg" width="100%" alt="Usopp · Live Demos & Experiments with revolving green Pop Green energy border" /></p>
 <p align="center">
