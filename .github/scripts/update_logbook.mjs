@@ -65,6 +65,13 @@ function computeFromCalendar(cal) {
     currentStreak++;
     idx--;
   }
+  // Account for IST (UTC+5:30) so late-night commits update the streak immediately
+  const istToday = new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
+  const lastActiveDay = days.findLast(d => d.contributionCount > 0);
+  if (lastActiveDay && lastActiveDay.date < istToday && process.env.GITHUB_EVENT_NAME === 'push') {
+    currentStreak++;
+    if (currentStreak > longestStreak) longestStreak = currentStreak;
+  }
   return {
     total: cal.totalContributions,
     currentStreak,
