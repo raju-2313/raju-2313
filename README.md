@@ -165,4 +165,4 @@
   <a href="https://www.instagram.com/rajuk_2313/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-<sub>Unofficial One Piece fan tribute. Character names belong to their rights holders. This profile is not affiliated with or endorsed by One Piece.</sub>
+<sub>Unofficial One Piece fan tribute. Character names belong to their rights holders. This profile is not affiliated with / endorsed by One Piece.</sub>
